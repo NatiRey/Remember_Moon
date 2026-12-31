@@ -1,0 +1,2543 @@
+{
+  "es": {
+    "luna_fase_signo": {
+      "newMoon_aries": {
+        "phrase": "(algo quiere nacer)",
+        "prompts": [
+          "Hoy quiero...",
+          "Me gustaría...",
+          "Hoy estoy lista para...",
+          "Siento ganas de...",
+          "Me entusiasma la idea de...",
+          "Me llama la atención...",
+          "Quisiera animarme a...",
+          "Me gustaría explorar...",
+          "Me gustaría enfrentar..."
+        ]
+      },
+      "waxingCrescent_aries": {
+        "phrase": "(la energía ya está en movimiento)",
+        "prompts": [
+          "Estoy avanzando hacia...",
+          "Estoy dedicando energía a...",
+          "Estoy descubriendo...",
+          "Estoy apostando por...",
+          "Estoy encontrando fuerza para..."
+        ]
+      },
+      "firstQuarter_aries": {
+        "phrase": "(la energía ya está en movimiento)",
+        "prompts": [
+          "Estoy avanzando hacia...",
+          "Estoy dedicando energía a...",
+          "Estoy descubriendo...",
+          "Estoy apostando por...",
+          "Estoy encontrando fuerza para..."
+        ]
+      },
+      "waxingGibbous_aries": {
+        "phrase": "(la energía ya está en movimiento)",
+        "prompts": [
+          "Estoy avanzando hacia...",
+          "Estoy dedicando energía a...",
+          "Estoy descubriendo...",
+          "Estoy apostando por...",
+          "Estoy encontrando fuerza para..."
+        ]
+      },
+      "fullMoon_aries": {
+        "phrase": "(veo lo que produjo mi impulso)",
+        "prompts": [
+          "Ahora veo que...",
+          "Hoy comprendo mejor...",
+          "Reconozco que...",
+          "Hoy me doy cuenta de...",
+          "Hoy puedo ver con más claridad...",
+          "Estoy orgullosa de...",
+          "Descubrí que...",
+          "Ya no puedo ignorar...",
+          "Resultó evidente que...",
+          "Confirmé que..."
+        ]
+      },
+      "waningGibbous_aries": {
+        "phrase": "(revisar el impulso, soltar luchas)",
+        "prompts": [
+          "Ya no necesito...",
+          "Estoy soltando...",
+          "Perdió importancia...",
+          "Decidí alejarme de...",
+          "Quiero hacer espacio para...",
+          "Todavía me cuesta soltar..."
+        ]
+      },
+      "lastQuarter_aries": {
+        "phrase": "(revisar el impulso, soltar luchas)",
+        "prompts": [
+          "Ya no necesito...",
+          "Estoy soltando...",
+          "Perdió importancia...",
+          "Decidí alejarme de...",
+          "Quiero hacer espacio para...",
+          "Todavía me cuesta soltar..."
+        ]
+      },
+      "waningCrescent_aries": {
+        "phrase": "(revisar el impulso, soltar luchas)",
+        "prompts": [
+          "Ya no necesito...",
+          "Estoy soltando...",
+          "Perdió importancia...",
+          "Decidí alejarme de...",
+          "Quiero hacer espacio para...",
+          "Todavía me cuesta soltar..."
+        ]
+      },
+      "newMoon_taurus": {
+        "phrase": "(sembrar, atraer, reconocer necesidades)",
+        "prompts": [
+          "Quiero cuidar...",
+          "Me gustaría construir...",
+          "Quiero darle más valor a...",
+          "Me gustaría disfrutar más de...",
+          "Estoy considerando invertir energía en...",
+          "Me gustaría fortalecer...",
+          "Quiero crear una base para...",
+          "Hay algo que quiero cultivar...",
+          "Me gustaría sentir más estabilidad en...",
+          "Estoy prestando más atención a..."
+        ]
+      },
+      "waxingCrescent_taurus": {
+        "phrase": "(alimentar, sostener, desarrollar)",
+        "prompts": [
+          "Estoy construyendo...",
+          "Estoy fortaleciendo...",
+          "Estoy cuidando...",
+          "Estoy desarrollando...",
+          "Estoy dedicando tiempo a...",
+          "Estoy siendo constante con...",
+          "Estoy invirtiendo energía en...",
+          "Estoy aprendiendo a valorar...",
+          "Estoy consolidando...",
+          "Estoy dando forma a..."
+        ]
+      },
+      "firstQuarter_taurus": {
+        "phrase": "(alimentar, sostener, desarrollar)",
+        "prompts": [
+          "Estoy construyendo...",
+          "Estoy fortaleciendo...",
+          "Estoy cuidando...",
+          "Estoy desarrollando...",
+          "Estoy dedicando tiempo a...",
+          "Estoy siendo constante con...",
+          "Estoy invirtiendo energía en...",
+          "Estoy aprendiendo a valorar...",
+          "Estoy consolidando...",
+          "Estoy dando forma a..."
+        ]
+      },
+      "waxingGibbous_taurus": {
+        "phrase": "(alimentar, sostener, desarrollar)",
+        "prompts": [
+          "Estoy construyendo...",
+          "Estoy fortaleciendo...",
+          "Estoy cuidando...",
+          "Estoy desarrollando...",
+          "Estoy dedicando tiempo a...",
+          "Estoy siendo constante con...",
+          "Estoy invirtiendo energía en...",
+          "Estoy aprendiendo a valorar...",
+          "Estoy consolidando...",
+          "Estoy dando forma a..."
+        ]
+      },
+      "fullMoon_taurus": {
+        "phrase": "(observar resultados, reconocer valor)",
+        "prompts": [
+          "Valoro...",
+          "Aprecio...",
+          "Reconozco la importancia de...",
+          "Estoy agradecida por...",
+          "Puedo ver el crecimiento de...",
+          "Confirmé el valor de...",
+          "Me doy cuenta de cuánto significa...",
+          "Estoy disfrutando...",
+          "Veo con claridad...",
+          "Reconozco que ya tengo..."
+        ]
+      },
+      "waningGibbous_taurus": {
+        "phrase": "(soltar apegos, simplificar)",
+        "prompts": [
+          "Me cuesta soltar...",
+          "Ya no necesito sostener...",
+          "Estoy dejando atrás...",
+          "Estoy simplificando...",
+          "Estoy aprendiendo a desprenderme de...",
+          "Ya no le doy tanto valor a...",
+          "Estoy haciendo espacio para...",
+          "Estoy liberándome de...",
+          "Estoy reconsiderando...",
+          "Estoy dejando descansar..."
+        ]
+      },
+      "lastQuarter_taurus": {
+        "phrase": "(soltar apegos, simplificar)",
+        "prompts": [
+          "Me cuesta soltar...",
+          "Ya no necesito sostener...",
+          "Estoy dejando atrás...",
+          "Estoy simplificando...",
+          "Estoy aprendiendo a desprenderme de...",
+          "Ya no le doy tanto valor a...",
+          "Estoy haciendo espacio para...",
+          "Estoy liberándome de...",
+          "Estoy reconsiderando...",
+          "Estoy dejando descansar..."
+        ]
+      },
+      "waningCrescent_taurus": {
+        "phrase": "(soltar apegos, simplificar)",
+        "prompts": [
+          "Me cuesta soltar...",
+          "Ya no necesito sostener...",
+          "Estoy dejando atrás...",
+          "Estoy simplificando...",
+          "Estoy aprendiendo a desprenderme de...",
+          "Ya no le doy tanto valor a...",
+          "Estoy haciendo espacio para...",
+          "Estoy liberándome de...",
+          "Estoy reconsiderando...",
+          "Estoy dejando descansar..."
+        ]
+      },
+      "newMoon_gemini": {
+        "phrase": "(algo despierta la curiosidad)",
+        "prompts": [
+          "Me interesa...",
+          "Siento curiosidad por...",
+          "Me gustaría aprender...",
+          "Quiero entender mejor...",
+          "Estoy empezando a explorar...",
+          "Me llama la atención...",
+          "Quiero investigar...",
+          "Me gustaría conversar sobre...",
+          "Estoy descubriendo interés en...",
+          "Me pregunto..."
+        ]
+      },
+      "waxingCrescent_gemini": {
+        "phrase": "(la información circula)",
+        "prompts": [
+          "Estoy aprendiendo...",
+          "Estoy investigando...",
+          "Estoy compartiendo...",
+          "Estoy conversando sobre...",
+          "Estoy conectando ideas sobre...",
+          "Estoy descubriendo...",
+          "Estoy observando...",
+          "Estoy intercambiando...",
+          "Estoy explorando distintas posibilidades para...",
+          "Estoy encontrando nuevas perspectivas sobre..."
+        ]
+      },
+      "firstQuarter_gemini": {
+        "phrase": "(la información circula)",
+        "prompts": [
+          "Estoy aprendiendo...",
+          "Estoy investigando...",
+          "Estoy compartiendo...",
+          "Estoy conversando sobre...",
+          "Estoy conectando ideas sobre...",
+          "Estoy descubriendo...",
+          "Estoy observando...",
+          "Estoy intercambiando...",
+          "Estoy explorando distintas posibilidades para...",
+          "Estoy encontrando nuevas perspectivas sobre..."
+        ]
+      },
+      "waxingGibbous_gemini": {
+        "phrase": "(la información circula)",
+        "prompts": [
+          "Estoy aprendiendo...",
+          "Estoy investigando...",
+          "Estoy compartiendo...",
+          "Estoy conversando sobre...",
+          "Estoy conectando ideas sobre...",
+          "Estoy descubriendo...",
+          "Estoy observando...",
+          "Estoy intercambiando...",
+          "Estoy explorando distintas posibilidades para...",
+          "Estoy encontrando nuevas perspectivas sobre..."
+        ]
+      },
+      "fullMoon_gemini": {
+        "phrase": "(algo se comprende o se vuelve consciente)",
+        "prompts": [
+          "Comprendo mejor...",
+          "Descubrí que...",
+          "Me doy cuenta de...",
+          "Ahora veo...",
+          "Entendí...",
+          "Logré expresar...",
+          "Reconozco una nueva perspectiva sobre...",
+          "Confirmé que...",
+          "Puedo poner en palabras...",
+          "Veo con más claridad..."
+        ]
+      },
+      "waningGibbous_gemini": {
+        "phrase": "(dejar ruido, creencias, información innecesaria)",
+        "prompts": [
+          "Ya no necesito entender...",
+          "Estoy dejando de darle vueltas a...",
+          "Estoy soltando una idea sobre...",
+          "Estoy cambiando de opinión sobre...",
+          "Ya no me interesa tanto...",
+          "Estoy dejando atrás una forma de pensar sobre...",
+          "Estoy simplificando...",
+          "Estoy haciendo espacio para nuevas perspectivas sobre...",
+          "Estoy dejando de cuestionarme...",
+          "Ya no siento la necesidad de explicar..."
+        ]
+      },
+      "lastQuarter_gemini": {
+        "phrase": "(dejar ruido, creencias, información innecesaria)",
+        "prompts": [
+          "Ya no necesito entender...",
+          "Estoy dejando de darle vueltas a...",
+          "Estoy soltando una idea sobre...",
+          "Estoy cambiando de opinión sobre...",
+          "Ya no me interesa tanto...",
+          "Estoy dejando atrás una forma de pensar sobre...",
+          "Estoy simplificando...",
+          "Estoy haciendo espacio para nuevas perspectivas sobre...",
+          "Estoy dejando de cuestionarme...",
+          "Ya no siento la necesidad de explicar..."
+        ]
+      },
+      "waningCrescent_gemini": {
+        "phrase": "(dejar ruido, creencias, información innecesaria)",
+        "prompts": [
+          "Ya no necesito entender...",
+          "Estoy dejando de darle vueltas a...",
+          "Estoy soltando una idea sobre...",
+          "Estoy cambiando de opinión sobre...",
+          "Ya no me interesa tanto...",
+          "Estoy dejando atrás una forma de pensar sobre...",
+          "Estoy simplificando...",
+          "Estoy haciendo espacio para nuevas perspectivas sobre...",
+          "Estoy dejando de cuestionarme...",
+          "Ya no siento la necesidad de explicar..."
+        ]
+      },
+      "newMoon_cancer": {
+        "phrase": "(algo importante pide atención)",
+        "prompts": [
+          "Necesito...",
+          "Me hace bien...",
+          "Quiero acercarme a...",
+          "Me gustaría cuidar...",
+          "Extraño...",
+          "Quiero darle lugar a...",
+          "Me gustaría fortalecer...",
+          "Quisiera recuperar..."
+        ]
+      },
+      "waxingCrescent_cancer": {
+        "phrase": "(algo importante está siendo nutrido)",
+        "prompts": [
+          "Estoy cuidando...",
+          "Estoy fortaleciendo...",
+          "Estoy acompañando...",
+          "Estoy dedicando tiempo a...",
+          "Estoy sosteniendo...",
+          "Estoy cultivando...",
+          "Estoy prestando atención a...",
+          "Estoy acercándome a..."
+        ]
+      },
+      "firstQuarter_cancer": {
+        "phrase": "(algo importante está siendo nutrido)",
+        "prompts": [
+          "Estoy cuidando...",
+          "Estoy fortaleciendo...",
+          "Estoy acompañando...",
+          "Estoy dedicando tiempo a...",
+          "Estoy sosteniendo...",
+          "Estoy cultivando...",
+          "Estoy prestando atención a...",
+          "Estoy acercándome a..."
+        ]
+      },
+      "waxingGibbous_cancer": {
+        "phrase": "(algo importante está siendo nutrido)",
+        "prompts": [
+          "Estoy cuidando...",
+          "Estoy fortaleciendo...",
+          "Estoy acompañando...",
+          "Estoy dedicando tiempo a...",
+          "Estoy sosteniendo...",
+          "Estoy cultivando...",
+          "Estoy prestando atención a...",
+          "Estoy acercándome a..."
+        ]
+      },
+      "fullMoon_cancer": {
+        "phrase": "(algo muestra lo que significa para mí)",
+        "prompts": [
+          "Aprecio...",
+          "Agradezco...",
+          "Recuerdo...",
+          "Reconozco...",
+          "Me doy cuenta de cuánto significa...",
+          "Valoro...",
+          "Comprendo mejor...",
+          "Confirmé la importancia de..."
+        ]
+      },
+      "waningGibbous_cancer": {
+        "phrase": "(algo puede descansar)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy haciendo espacio para...",
+          "Estoy dejando descansar...",
+          "Estoy aprendiendo a soltar...",
+          "Ya no quiero sostener...",
+          "Estoy despidiéndome de..."
+        ]
+      },
+      "lastQuarter_cancer": {
+        "phrase": "(algo puede descansar)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy haciendo espacio para...",
+          "Estoy dejando descansar...",
+          "Estoy aprendiendo a soltar...",
+          "Ya no quiero sostener...",
+          "Estoy despidiéndome de..."
+        ]
+      },
+      "waningCrescent_cancer": {
+        "phrase": "(algo puede descansar)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy haciendo espacio para...",
+          "Estoy dejando descansar...",
+          "Estoy aprendiendo a soltar...",
+          "Ya no quiero sostener...",
+          "Estoy despidiéndome de..."
+        ]
+      },
+      "newMoon_leo": {
+        "phrase": "(algo quiere expresarse)",
+        "prompts": [
+          "Quiero mostrar...",
+          "Me gustaría crear...",
+          "Tengo ganas de compartir...",
+          "Quiero animarme a...",
+          "Me entusiasma la idea de...",
+          "Me gustaría brillar en...",
+          "Quiero desarrollar...",
+          "Me gustaría disfrutar más de..."
+        ]
+      },
+      "waxingCrescent_leo": {
+        "phrase": "(algo busca ocupar su lugar)",
+        "prompts": [
+          "Estoy creando...",
+          "Estoy expresando...",
+          "Estoy compartiendo...",
+          "Estoy desarrollando...",
+          "Estoy confiando más en...",
+          "Estoy mostrando...",
+          "Estoy dando vida a...",
+          "Estoy apostando por..."
+        ]
+      },
+      "firstQuarter_leo": {
+        "phrase": "(algo busca ocupar su lugar)",
+        "prompts": [
+          "Estoy creando...",
+          "Estoy expresando...",
+          "Estoy compartiendo...",
+          "Estoy desarrollando...",
+          "Estoy confiando más en...",
+          "Estoy mostrando...",
+          "Estoy dando vida a...",
+          "Estoy apostando por..."
+        ]
+      },
+      "waxingGibbous_leo": {
+        "phrase": "(algo busca ocupar su lugar)",
+        "prompts": [
+          "Estoy creando...",
+          "Estoy expresando...",
+          "Estoy compartiendo...",
+          "Estoy desarrollando...",
+          "Estoy confiando más en...",
+          "Estoy mostrando...",
+          "Estoy dando vida a...",
+          "Estoy apostando por..."
+        ]
+      },
+      "fullMoon_leo": {
+        "phrase": "(algo se vuelve visible)",
+        "prompts": [
+          "Reconozco...",
+          "Estoy orgullosa de...",
+          "Descubrí...",
+          "Me doy cuenta de...",
+          "Confirmé...",
+          "Veo con claridad...",
+          "Aprecio...",
+          "Puedo reconocer..."
+        ]
+      },
+      "waningGibbous_leo": {
+        "phrase": "(algo ya no necesita demostrarse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Ya no necesito demostrar...",
+          "Estoy dejando atrás...",
+          "Estoy aprendiendo a confiar en...",
+          "Estoy haciendo espacio para...",
+          "Ya no busco...",
+          "Estoy dejando descansar...",
+          "Estoy liberándome de..."
+        ]
+      },
+      "lastQuarter_leo": {
+        "phrase": "(algo ya no necesita demostrarse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Ya no necesito demostrar...",
+          "Estoy dejando atrás...",
+          "Estoy aprendiendo a confiar en...",
+          "Estoy haciendo espacio para...",
+          "Ya no busco...",
+          "Estoy dejando descansar...",
+          "Estoy liberándome de..."
+        ]
+      },
+      "waningCrescent_leo": {
+        "phrase": "(algo ya no necesita demostrarse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Ya no necesito demostrar...",
+          "Estoy dejando atrás...",
+          "Estoy aprendiendo a confiar en...",
+          "Estoy haciendo espacio para...",
+          "Ya no busco...",
+          "Estoy dejando descansar...",
+          "Estoy liberándome de..."
+        ]
+      },
+      "newMoon_virgo": {
+        "phrase": "(algo puede mejorarse)",
+        "prompts": [
+          "Me gustaría ordenar...",
+          "Quiero prestar más atención a...",
+          "Estoy considerando ajustar...",
+          "Me gustaría mejorar...",
+          "Quiero simplificar...",
+          "Me gustaría organizar...",
+          "Estoy pensando en cuidar mejor...",
+          "Quiero desarrollar..."
+        ]
+      },
+      "waxingCrescent_virgo": {
+        "phrase": "(algo está siendo refinado)",
+        "prompts": [
+          "Estoy organizando...",
+          "Estoy mejorando...",
+          "Estoy ajustando...",
+          "Estoy aprendiendo...",
+          "Estoy desarrollando...",
+          "Estoy practicando...",
+          "Estoy prestando atención a...",
+          "Estoy perfeccionando..."
+        ]
+      },
+      "firstQuarter_virgo": {
+        "phrase": "(algo está siendo refinado)",
+        "prompts": [
+          "Estoy organizando...",
+          "Estoy mejorando...",
+          "Estoy ajustando...",
+          "Estoy aprendiendo...",
+          "Estoy desarrollando...",
+          "Estoy practicando...",
+          "Estoy prestando atención a...",
+          "Estoy perfeccionando..."
+        ]
+      },
+      "waxingGibbous_virgo": {
+        "phrase": "(algo está siendo refinado)",
+        "prompts": [
+          "Estoy organizando...",
+          "Estoy mejorando...",
+          "Estoy ajustando...",
+          "Estoy aprendiendo...",
+          "Estoy desarrollando...",
+          "Estoy practicando...",
+          "Estoy prestando atención a...",
+          "Estoy perfeccionando..."
+        ]
+      },
+      "fullMoon_virgo": {
+        "phrase": "(algo muestra cómo funciona)",
+        "prompts": [
+          "Comprendo mejor...",
+          "Reconozco...",
+          "Me doy cuenta de...",
+          "Descubrí...",
+          "Confirmé...",
+          "Veo con claridad...",
+          "Aprendí que...",
+          "Identifiqué..."
+        ]
+      },
+      "waningGibbous_virgo": {
+        "phrase": "(algo puede depurarse)",
+        "prompts": [
+          "Estoy simplificando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy corrigiendo...",
+          "Estoy descartando...",
+          "Estoy soltando...",
+          "Estoy reorganizando...",
+          "Estoy haciendo espacio para..."
+        ]
+      },
+      "lastQuarter_virgo": {
+        "phrase": "(algo puede depurarse)",
+        "prompts": [
+          "Estoy simplificando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy corrigiendo...",
+          "Estoy descartando...",
+          "Estoy soltando...",
+          "Estoy reorganizando...",
+          "Estoy haciendo espacio para..."
+        ]
+      },
+      "waningCrescent_virgo": {
+        "phrase": "(algo puede depurarse)",
+        "prompts": [
+          "Estoy simplificando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy corrigiendo...",
+          "Estoy descartando...",
+          "Estoy soltando...",
+          "Estoy reorganizando...",
+          "Estoy haciendo espacio para..."
+        ]
+      },
+      "newMoon_libra": {
+        "phrase": "(algo busca equilibrio)",
+        "prompts": [
+          "Me gustaría acercarme a...",
+          "Quiero comprender mejor...",
+          "Me gustaría compartir...",
+          "Quiero encontrar un punto de encuentro con...",
+          "Estoy considerando...",
+          "Me gustaría abrirme a...",
+          "Quiero escuchar más...",
+          "Me gustaría fortalecer un vínculo con..."
+        ]
+      },
+      "waxingCrescent_libra": {
+        "phrase": "(algo está encontrando su lugar)",
+        "prompts": [
+          "Estoy construyendo...",
+          "Estoy compartiendo...",
+          "Estoy escuchando...",
+          "Estoy colaborando...",
+          "Estoy fortaleciendo...",
+          "Estoy encontrando equilibrio en...",
+          "Estoy creando espacio para..."
+        ]
+      },
+      "firstQuarter_libra": {
+        "phrase": "(algo está encontrando su lugar)",
+        "prompts": [
+          "Estoy construyendo...",
+          "Estoy compartiendo...",
+          "Estoy escuchando...",
+          "Estoy colaborando...",
+          "Estoy fortaleciendo...",
+          "Estoy encontrando equilibrio en...",
+          "Estoy creando espacio para..."
+        ]
+      },
+      "waxingGibbous_libra": {
+        "phrase": "(algo está encontrando su lugar)",
+        "prompts": [
+          "Estoy construyendo...",
+          "Estoy compartiendo...",
+          "Estoy escuchando...",
+          "Estoy colaborando...",
+          "Estoy fortaleciendo...",
+          "Estoy encontrando equilibrio en...",
+          "Estoy creando espacio para..."
+        ]
+      },
+      "fullMoon_libra": {
+        "phrase": "(algo revela su dinámica)",
+        "prompts": [
+          "Reconozco...",
+          "Comprendo mejor...",
+          "Me doy cuenta de...",
+          "Aprecio...",
+          "Confirmé...",
+          "Veo con claridad...",
+          "Valoro...",
+          "Descubrí..."
+        ]
+      },
+      "waningGibbous_libra": {
+        "phrase": "(algo puede reacomodarse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy tomando distancia de...",
+          "Estoy redefiniendo...",
+          "Estoy haciendo espacio para...",
+          "Estoy reconsiderando...",
+          "Estoy recuperando el equilibrio en..."
+        ]
+      },
+      "lastQuarter_libra": {
+        "phrase": "(algo puede reacomodarse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy tomando distancia de...",
+          "Estoy redefiniendo...",
+          "Estoy haciendo espacio para...",
+          "Estoy reconsiderando...",
+          "Estoy recuperando el equilibrio en..."
+        ]
+      },
+      "waningCrescent_libra": {
+        "phrase": "(algo puede reacomodarse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy tomando distancia de...",
+          "Estoy redefiniendo...",
+          "Estoy haciendo espacio para...",
+          "Estoy reconsiderando...",
+          "Estoy recuperando el equilibrio en..."
+        ]
+      },
+      "newMoon_scorpio": {
+        "phrase": "(algo profundo busca revelarse)",
+        "prompts": [
+          "Quiero comprender...",
+          "Me gustaría explorar...",
+          "Siento curiosidad por...",
+          "Estoy lista para mirar...",
+          "Quiero acercarme a...",
+          "Me gustaría descubrir...",
+          "Hay algo que quiero entender mejor sobre...",
+          "Estoy considerando profundizar en..."
+        ]
+      },
+      "waxingCrescent_scorpio": {
+        "phrase": "(algo está siendo atravesado)",
+        "prompts": [
+          "Estoy explorando...",
+          "Estoy profundizando en...",
+          "Estoy enfrentando...",
+          "Estoy descubriendo...",
+          "Estoy atravesando...",
+          "Estoy investigando...",
+          "Estoy observando...",
+          "Estoy conectando con..."
+        ]
+      },
+      "firstQuarter_scorpio": {
+        "phrase": "(algo está siendo atravesado)",
+        "prompts": [
+          "Estoy explorando...",
+          "Estoy profundizando en...",
+          "Estoy enfrentando...",
+          "Estoy descubriendo...",
+          "Estoy atravesando...",
+          "Estoy investigando...",
+          "Estoy observando...",
+          "Estoy conectando con..."
+        ]
+      },
+      "waxingGibbous_scorpio": {
+        "phrase": "(algo está siendo atravesado)",
+        "prompts": [
+          "Estoy explorando...",
+          "Estoy profundizando en...",
+          "Estoy enfrentando...",
+          "Estoy descubriendo...",
+          "Estoy atravesando...",
+          "Estoy investigando...",
+          "Estoy observando...",
+          "Estoy conectando con..."
+        ]
+      },
+      "fullMoon_scorpio": {
+        "phrase": "(algo revela su verdad)",
+        "prompts": [
+          "Reconozco...",
+          "Descubrí...",
+          "Comprendo mejor...",
+          "Me doy cuenta de...",
+          "Ya no puedo ignorar...",
+          "Veo con claridad...",
+          "Confirmé...",
+          "Ahora entiendo..."
+        ]
+      },
+      "waningGibbous_scorpio": {
+        "phrase": "(algo puede transformarse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy liberándome de...",
+          "Estoy cerrando...",
+          "Estoy dejando ir...",
+          "Estoy transformando mi relación con...",
+          "Estoy haciendo espacio para..."
+        ]
+      },
+      "lastQuarter_scorpio": {
+        "phrase": "(algo puede transformarse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy liberándome de...",
+          "Estoy cerrando...",
+          "Estoy dejando ir...",
+          "Estoy transformando mi relación con...",
+          "Estoy haciendo espacio para..."
+        ]
+      },
+      "waningCrescent_scorpio": {
+        "phrase": "(algo puede transformarse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy liberándome de...",
+          "Estoy cerrando...",
+          "Estoy dejando ir...",
+          "Estoy transformando mi relación con...",
+          "Estoy haciendo espacio para..."
+        ]
+      },
+      "newMoon_sagittarius": {
+        "phrase": "(algo invita a expandirse)",
+        "prompts": [
+          "Me gustaría explorar...",
+          "Quiero descubrir...",
+          "Siento curiosidad por...",
+          "Me gustaría aventurarme en...",
+          "Quiero ampliar mi mirada sobre...",
+          "Estoy considerando...",
+          "Me gustaría aprender más sobre...",
+          "Hay algo que me llama hacia..."
+        ]
+      },
+      "waxingCrescent_sagittarius": {
+        "phrase": "(algo amplía el horizonte)",
+        "prompts": [
+          "Estoy explorando...",
+          "Estoy aprendiendo...",
+          "Estoy descubriendo...",
+          "Estoy ampliando...",
+          "Estoy siguiendo mi curiosidad sobre...",
+          "Estoy abriéndome a...",
+          "Estoy avanzando hacia...",
+          "Estoy encontrando nuevas posibilidades en..."
+        ]
+      },
+      "firstQuarter_sagittarius": {
+        "phrase": "(algo amplía el horizonte)",
+        "prompts": [
+          "Estoy explorando...",
+          "Estoy aprendiendo...",
+          "Estoy descubriendo...",
+          "Estoy ampliando...",
+          "Estoy siguiendo mi curiosidad sobre...",
+          "Estoy abriéndome a...",
+          "Estoy avanzando hacia...",
+          "Estoy encontrando nuevas posibilidades en..."
+        ]
+      },
+      "waxingGibbous_sagittarius": {
+        "phrase": "(algo amplía el horizonte)",
+        "prompts": [
+          "Estoy explorando...",
+          "Estoy aprendiendo...",
+          "Estoy descubriendo...",
+          "Estoy ampliando...",
+          "Estoy siguiendo mi curiosidad sobre...",
+          "Estoy abriéndome a...",
+          "Estoy avanzando hacia...",
+          "Estoy encontrando nuevas posibilidades en..."
+        ]
+      },
+      "fullMoon_sagittarius": {
+        "phrase": "(algo cobra sentido)",
+        "prompts": [
+          "Comprendo mejor...",
+          "Descubrí...",
+          "Me doy cuenta de...",
+          "Ahora veo...",
+          "Confirmé...",
+          "Reconozco...",
+          "Aprendí que...",
+          "Veo con más claridad..."
+        ]
+      },
+      "waningGibbous_sagittarius": {
+        "phrase": "(algo puede integrarse)",
+        "prompts": [
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy reconsiderando...",
+          "Estoy simplificando...",
+          "Estoy soltando...",
+          "Estoy cambiando mi perspectiva sobre...",
+          "Estoy integrando...",
+          "Estoy haciendo espacio para..."
+        ]
+      },
+      "lastQuarter_sagittarius": {
+        "phrase": "(algo puede integrarse)",
+        "prompts": [
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy reconsiderando...",
+          "Estoy simplificando...",
+          "Estoy soltando...",
+          "Estoy cambiando mi perspectiva sobre...",
+          "Estoy integrando...",
+          "Estoy haciendo espacio para..."
+        ]
+      },
+      "waningCrescent_sagittarius": {
+        "phrase": "(algo puede integrarse)",
+        "prompts": [
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy reconsiderando...",
+          "Estoy simplificando...",
+          "Estoy soltando...",
+          "Estoy cambiando mi perspectiva sobre...",
+          "Estoy integrando...",
+          "Estoy haciendo espacio para..."
+        ]
+      },
+      "newMoon_capricorn": {
+        "phrase": "(algo merece compromiso)",
+        "prompts": [
+          "Quiero construir...",
+          "Me gustaría desarrollar...",
+          "Estoy considerando asumir...",
+          "Quiero avanzar en...",
+          "Me gustaría fortalecer...",
+          "Quiero dar forma a...",
+          "Estoy pensando en priorizar...",
+          "Hay algo que quiero concretar..."
+        ]
+      },
+      "waxingCrescent_capricorn": {
+        "phrase": "(algo está tomando estructura)",
+        "prompts": [
+          "Estoy construyendo...",
+          "Estoy avanzando en...",
+          "Estoy desarrollando...",
+          "Estoy organizando...",
+          "Estoy fortaleciendo...",
+          "Estoy trabajando en...",
+          "Estoy sosteniendo...",
+          "Estoy consolidando..."
+        ]
+      },
+      "firstQuarter_capricorn": {
+        "phrase": "(algo está tomando estructura)",
+        "prompts": [
+          "Estoy construyendo...",
+          "Estoy avanzando en...",
+          "Estoy desarrollando...",
+          "Estoy organizando...",
+          "Estoy fortaleciendo...",
+          "Estoy trabajando en...",
+          "Estoy sosteniendo...",
+          "Estoy consolidando..."
+        ]
+      },
+      "waxingGibbous_capricorn": {
+        "phrase": "(algo está tomando estructura)",
+        "prompts": [
+          "Estoy construyendo...",
+          "Estoy avanzando en...",
+          "Estoy desarrollando...",
+          "Estoy organizando...",
+          "Estoy fortaleciendo...",
+          "Estoy trabajando en...",
+          "Estoy sosteniendo...",
+          "Estoy consolidando..."
+        ]
+      },
+      "fullMoon_capricorn": {
+        "phrase": "(algo muestra sus resultados)",
+        "prompts": [
+          "Reconozco...",
+          "Confirmé...",
+          "Veo con claridad...",
+          "Me doy cuenta de...",
+          "Comprendo mejor...",
+          "Aprecio...",
+          "Descubrí...",
+          "Valoro..."
+        ]
+      },
+      "waningGibbous_capricorn": {
+        "phrase": "(algo puede reestructurarse)",
+        "prompts": [
+          "Estoy simplificando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy reorganizando...",
+          "Estoy soltando...",
+          "Estoy redefiniendo...",
+          "Estoy haciendo espacio para...",
+          "Estoy cerrando..."
+        ]
+      },
+      "lastQuarter_capricorn": {
+        "phrase": "(algo puede reestructurarse)",
+        "prompts": [
+          "Estoy simplificando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy reorganizando...",
+          "Estoy soltando...",
+          "Estoy redefiniendo...",
+          "Estoy haciendo espacio para...",
+          "Estoy cerrando..."
+        ]
+      },
+      "waningCrescent_capricorn": {
+        "phrase": "(algo puede reestructurarse)",
+        "prompts": [
+          "Estoy simplificando...",
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy reorganizando...",
+          "Estoy soltando...",
+          "Estoy redefiniendo...",
+          "Estoy haciendo espacio para...",
+          "Estoy cerrando..."
+        ]
+      },
+      "newMoon_aquarius": {
+        "phrase": "(algo diferente busca espacio)",
+        "prompts": [
+          "Me gustaría explorar...",
+          "Quiero probar...",
+          "Estoy considerando...",
+          "Me interesa descubrir...",
+          "Quiero abrirme a...",
+          "Siento curiosidad por...",
+          "Me gustaría hacer las cosas de otra manera en...",
+          "Hay una idea que me gustaría desarrollar..."
+        ]
+      },
+      "waxingCrescent_aquarius": {
+        "phrase": "(algo está tomando una nueva forma)",
+        "prompts": [
+          "Estoy explorando...",
+          "Estoy experimentando con...",
+          "Estoy desarrollando...",
+          "Estoy cuestionando...",
+          "Estoy descubriendo...",
+          "Estoy conectando con...",
+          "Estoy ampliando mi visión sobre...",
+          "Estoy encontrando nuevas posibilidades para..."
+        ]
+      },
+      "firstQuarter_aquarius": {
+        "phrase": "(algo está tomando una nueva forma)",
+        "prompts": [
+          "Estoy explorando...",
+          "Estoy experimentando con...",
+          "Estoy desarrollando...",
+          "Estoy cuestionando...",
+          "Estoy descubriendo...",
+          "Estoy conectando con...",
+          "Estoy ampliando mi visión sobre...",
+          "Estoy encontrando nuevas posibilidades para..."
+        ]
+      },
+      "waxingGibbous_aquarius": {
+        "phrase": "(algo está tomando una nueva forma)",
+        "prompts": [
+          "Estoy explorando...",
+          "Estoy experimentando con...",
+          "Estoy desarrollando...",
+          "Estoy cuestionando...",
+          "Estoy descubriendo...",
+          "Estoy conectando con...",
+          "Estoy ampliando mi visión sobre...",
+          "Estoy encontrando nuevas posibilidades para..."
+        ]
+      },
+      "fullMoon_aquarius": {
+        "phrase": "(algo revela una nueva perspectiva)",
+        "prompts": [
+          "Comprendo mejor...",
+          "Descubrí...",
+          "Me doy cuenta de...",
+          "Ahora veo...",
+          "Reconozco...",
+          "Confirmé...",
+          "Veo con más claridad...",
+          "Entendí que..."
+        ]
+      },
+      "waningGibbous_aquarius": {
+        "phrase": "(algo puede renovarse)",
+        "prompts": [
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy soltando...",
+          "Estoy replanteando...",
+          "Estoy cambiando mi mirada sobre...",
+          "Estoy liberándome de...",
+          "Estoy haciendo espacio para...",
+          "Estoy redefiniendo..."
+        ]
+      },
+      "lastQuarter_aquarius": {
+        "phrase": "(algo puede renovarse)",
+        "prompts": [
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy soltando...",
+          "Estoy replanteando...",
+          "Estoy cambiando mi mirada sobre...",
+          "Estoy liberándome de...",
+          "Estoy haciendo espacio para...",
+          "Estoy redefiniendo..."
+        ]
+      },
+      "waningCrescent_aquarius": {
+        "phrase": "(algo puede renovarse)",
+        "prompts": [
+          "Estoy dejando atrás...",
+          "Ya no necesito...",
+          "Estoy soltando...",
+          "Estoy replanteando...",
+          "Estoy cambiando mi mirada sobre...",
+          "Estoy liberándome de...",
+          "Estoy haciendo espacio para...",
+          "Estoy redefiniendo..."
+        ]
+      },
+      "newMoon_pisces": {
+        "phrase": "(algo busca ser escuchado)",
+        "prompts": [
+          "Me gustaría conectar con...",
+          "Quiero prestar atención a...",
+          "Estoy considerando...",
+          "Me gustaría explorar...",
+          "Hay algo que me llama hacia...",
+          "Quiero darle espacio a...",
+          "Siento curiosidad por...",
+          "Me gustaría acercarme a..."
+        ]
+      },
+      "waxingCrescent_pisces": {
+        "phrase": "(algo empieza a fluir)",
+        "prompts": [
+          "Estoy conectando con...",
+          "Estoy explorando...",
+          "Estoy imaginando...",
+          "Estoy observando...",
+          "Estoy escuchando...",
+          "Estoy dejando espacio para...",
+          "Estoy descubriendo...",
+          "Estoy permitiendo..."
+        ]
+      },
+      "firstQuarter_pisces": {
+        "phrase": "(algo empieza a fluir)",
+        "prompts": [
+          "Estoy conectando con...",
+          "Estoy explorando...",
+          "Estoy imaginando...",
+          "Estoy observando...",
+          "Estoy escuchando...",
+          "Estoy dejando espacio para...",
+          "Estoy descubriendo...",
+          "Estoy permitiendo..."
+        ]
+      },
+      "waxingGibbous_pisces": {
+        "phrase": "(algo empieza a fluir)",
+        "prompts": [
+          "Estoy conectando con...",
+          "Estoy explorando...",
+          "Estoy imaginando...",
+          "Estoy observando...",
+          "Estoy escuchando...",
+          "Estoy dejando espacio para...",
+          "Estoy descubriendo...",
+          "Estoy permitiendo..."
+        ]
+      },
+      "fullMoon_pisces": {
+        "phrase": "(algo se vuelve más perceptible)",
+        "prompts": [
+          "Reconozco...",
+          "Me doy cuenta de...",
+          "Comprendo mejor...",
+          "Descubrí...",
+          "Ahora veo...",
+          "Percibo con más claridad...",
+          "Confirmé...",
+          "Entendí que..."
+        ]
+      },
+      "waningGibbous_pisces": {
+        "phrase": "(algo puede disolverse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando ir...",
+          "Ya no necesito...",
+          "Estoy aceptando...",
+          "Estoy haciendo espacio para...",
+          "Estoy liberándome de...",
+          "Estoy dejando atrás...",
+          "Estoy cerrando..."
+        ]
+      },
+      "lastQuarter_pisces": {
+        "phrase": "(algo puede disolverse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando ir...",
+          "Ya no necesito...",
+          "Estoy aceptando...",
+          "Estoy haciendo espacio para...",
+          "Estoy liberándome de...",
+          "Estoy dejando atrás...",
+          "Estoy cerrando..."
+        ]
+      },
+      "waningCrescent_pisces": {
+        "phrase": "(algo puede disolverse)",
+        "prompts": [
+          "Estoy soltando...",
+          "Estoy dejando ir...",
+          "Ya no necesito...",
+          "Estoy aceptando...",
+          "Estoy haciendo espacio para...",
+          "Estoy liberándome de...",
+          "Estoy dejando atrás...",
+          "Estoy cerrando..."
+        ]
+      }
+    }
+  },
+  "en": {
+    "luna_fase_signo": {
+      "newMoon_aries": {
+        "phrase": "(something wants to be born)",
+        "prompts": [
+          "Today I want to...",
+          "I would like to...",
+          "Today I am ready to...",
+          "I feel like...",
+          "I am excited by the idea of...",
+          "It catches my attention...",
+          "I would like to dare to...",
+          "I would like to explore...",
+          "I would like to face..."
+        ]
+      },
+      "waxingCrescent_aries": {
+        "phrase": "(energy is already in motion)",
+        "prompts": [
+          "I am moving towards...",
+          "I am dedicating energy to...",
+          "I am discovering...",
+          "I am betting on...",
+          "I am finding strength to..."
+        ]
+      },
+      "firstQuarter_aries": {
+        "phrase": "(energy is already in motion)",
+        "prompts": [
+          "I am moving towards...",
+          "I am dedicating energy to...",
+          "I am discovering...",
+          "I am betting on...",
+          "I am finding strength to..."
+        ]
+      },
+      "waxingGibbous_aries": {
+        "phrase": "(energy is already in motion)",
+        "prompts": [
+          "I am moving towards...",
+          "I am dedicating energy to...",
+          "I am discovering...",
+          "I am betting on...",
+          "I am finding strength to..."
+        ]
+      },
+      "fullMoon_aries": {
+        "phrase": "(I see what my impulse produced)",
+        "prompts": [
+          "Now I see that...",
+          "Today I understand better...",
+          "I recognize that...",
+          "Today I realize that...",
+          "Today I can see with more clarity...",
+          "I am proud of...",
+          "I discovered that...",
+          "I can no longer ignore...",
+          "It became evident that...",
+          "I confirmed that..."
+        ]
+      },
+      "waningGibbous_aries": {
+        "phrase": "(review the impulse, let go of struggles)",
+        "prompts": [
+          "I no longer need...",
+          "I am letting go of...",
+          "Lost importance...",
+          "I decided to distance myself from...",
+          "I want to make space for...",
+          "I still find it hard to let go..."
+        ]
+      },
+      "lastQuarter_aries": {
+        "phrase": "(review the impulse, let go of struggles)",
+        "prompts": [
+          "I no longer need...",
+          "I am letting go of...",
+          "Lost importance...",
+          "I decided to distance myself from...",
+          "I want to make space for...",
+          "I still find it hard to let go..."
+        ]
+      },
+      "waningCrescent_aries": {
+        "phrase": "(review the impulse, let go of struggles)",
+        "prompts": [
+          "I no longer need...",
+          "I am letting go of...",
+          "Lost importance...",
+          "I decided to distance myself from...",
+          "I want to make space for...",
+          "I still find it hard to let go..."
+        ]
+      },
+      "newMoon_taurus": {
+        "phrase": "(plant, attract, recognize needs)",
+        "prompts": [
+          "I want to care for...",
+          "I would like to build...",
+          "I want to give more value to...",
+          "I would like to enjoy more of...",
+          "I am considering investing energy in...",
+          "I would like to strengthen...",
+          "I want to create a foundation for...",
+          "There is something I want to cultivate...",
+          "I would like to feel more stability in...",
+          "I am paying more attention to..."
+        ]
+      },
+      "waxingCrescent_taurus": {
+        "phrase": "(feed, sustain, develop)",
+        "prompts": [
+          "I am building...",
+          "I am strengthening...",
+          "I am caring for...",
+          "I am developing...",
+          "I am dedicating time to...",
+          "I am being consistent with...",
+          "I am investing energy in...",
+          "I am learning to value...",
+          "I am consolidating...",
+          "I am giving shape to..."
+        ]
+      },
+      "firstQuarter_taurus": {
+        "phrase": "(feed, sustain, develop)",
+        "prompts": [
+          "I am building...",
+          "I am strengthening...",
+          "I am caring for...",
+          "I am developing...",
+          "I am dedicating time to...",
+          "I am being consistent with...",
+          "I am investing energy in...",
+          "I am learning to value...",
+          "I am consolidating...",
+          "I am giving shape to..."
+        ]
+      },
+      "waxingGibbous_taurus": {
+        "phrase": "(feed, sustain, develop)",
+        "prompts": [
+          "I am building...",
+          "I am strengthening...",
+          "I am caring for...",
+          "I am developing...",
+          "I am dedicating time to...",
+          "I am being consistent with...",
+          "I am investing energy in...",
+          "I am learning to value...",
+          "I am consolidating...",
+          "I am giving shape to..."
+        ]
+      },
+      "fullMoon_taurus": {
+        "phrase": "(observe results, recognize value)",
+        "prompts": [
+          "I value...",
+          "I appreciate...",
+          "I recognize the importance of...",
+          "I am grateful for...",
+          "I can see the growth of...",
+          "I confirmed the value of...",
+          "I realize how much it means...",
+          "I am enjoying...",
+          "I see clearly...",
+          "I recognize that I already have..."
+        ]
+      },
+      "waningGibbous_taurus": {
+        "phrase": "(let go of attachments, simplify)",
+        "prompts": [
+          "It's hard for me to let go...",
+          "I no longer need to hold on to...",
+          "I am leaving behind...",
+          "I am simplifying...",
+          "I am learning to detach from...",
+          "I no longer give so much value to...",
+          "I am making space for...",
+          "I am freeing myself from...",
+          "I am reconsidering...",
+          "I am letting it rest..."
+        ]
+      },
+      "lastQuarter_taurus": {
+        "phrase": "(let go of attachments, simplify)",
+        "prompts": [
+          "It's hard for me to let go...",
+          "I no longer need to hold on to...",
+          "I am leaving behind...",
+          "I am simplifying...",
+          "I am learning to detach from...",
+          "I no longer give so much value to...",
+          "I am making space for...",
+          "I am freeing myself from...",
+          "I am reconsidering...",
+          "I am letting it rest..."
+        ]
+      },
+      "waningCrescent_taurus": {
+        "phrase": "(let go of attachments, simplify)",
+        "prompts": [
+          "It's hard for me to let go...",
+          "I no longer need to hold on to...",
+          "I am leaving behind...",
+          "I am simplifying...",
+          "I am learning to detach from...",
+          "I no longer give so much value to...",
+          "I am making space for...",
+          "I am freeing myself from...",
+          "I am reconsidering...",
+          "I am letting it rest..."
+        ]
+      },
+      "newMoon_gemini": {
+        "phrase": "(something awakens curiosity)",
+        "prompts": [
+          "I am interested in...",
+          "I feel curious about...",
+          "I would like to learn...",
+          "I want to understand better...",
+          "I am starting to explore...",
+          "It catches my attention...",
+          "I want to investigate...",
+          "I would like to converse about...",
+          "I am discovering interest in...",
+          "I wonder..."
+        ]
+      },
+      "waxingCrescent_gemini": {
+        "phrase": "(information circulates)",
+        "prompts": [
+          "I am learning...",
+          "I am investigating...",
+          "I am sharing...",
+          "I am talking about...",
+          "I am connecting ideas about...",
+          "I am discovering...",
+          "I am observing...",
+          "I am exchanging...",
+          "I am exploring different possibilities for...",
+          "I am finding new perspectives on..."
+        ]
+      },
+      "firstQuarter_gemini": {
+        "phrase": "(information circulates)",
+        "prompts": [
+          "I am learning...",
+          "I am investigating...",
+          "I am sharing...",
+          "I am talking about...",
+          "I am connecting ideas about...",
+          "I am discovering...",
+          "I am observing...",
+          "I am exchanging...",
+          "I am exploring different possibilities for...",
+          "I am finding new perspectives on..."
+        ]
+      },
+      "waxingGibbous_gemini": {
+        "phrase": "(information circulates)",
+        "prompts": [
+          "I am learning...",
+          "I am investigating...",
+          "I am sharing...",
+          "I am talking about...",
+          "I am connecting ideas about...",
+          "I am discovering...",
+          "I am observing...",
+          "I am exchanging...",
+          "I am exploring different possibilities for...",
+          "I am finding new perspectives on..."
+        ]
+      },
+      "fullMoon_gemini": {
+        "phrase": "(something is understood or becomes conscious)",
+        "prompts": [
+          "I understand better...",
+          "I discovered that...",
+          "I realize...",
+          "Now I see...",
+          "I understood...",
+          "I managed to express...",
+          "I recognize a new perspective on...",
+          "I confirmed that...",
+          "I can put into words...",
+          "I see with more clarity..."
+        ]
+      },
+      "waningGibbous_gemini": {
+        "phrase": "(leaving noise, beliefs, unnecessary information behind)",
+        "prompts": [
+          "I no longer need to understand...",
+          "I am stopping overthinking...",
+          "I am letting go of an idea about...",
+          "I am changing my mind about...",
+          "I am no longer so interested in...",
+          "I am leaving behind a way of thinking about...",
+          "I am simplifying...",
+          "I am making space for new perspectives on...",
+          "I am stopping questioning myself...",
+          "I no longer feel the need to explain..."
+        ]
+      },
+      "lastQuarter_gemini": {
+        "phrase": "(leaving noise, beliefs, unnecessary information behind)",
+        "prompts": [
+          "I no longer need to understand...",
+          "I am stopping overthinking...",
+          "I am letting go of an idea about...",
+          "I am changing my mind about...",
+          "I am no longer so interested in...",
+          "I am leaving behind a way of thinking about...",
+          "I am simplifying...",
+          "I am making space for new perspectives on...",
+          "I am stopping questioning myself...",
+          "I no longer feel the need to explain..."
+        ]
+      },
+      "waningCrescent_gemini": {
+        "phrase": "(leaving noise, beliefs, unnecessary information behind)",
+        "prompts": [
+          "I no longer need to understand...",
+          "I am stopping overthinking...",
+          "I am letting go of an idea about...",
+          "I am changing my mind about...",
+          "I am no longer so interested in...",
+          "I am leaving behind a way of thinking about...",
+          "I am simplifying...",
+          "I am making space for new perspectives on...",
+          "I am stopping questioning myself...",
+          "I no longer feel the need to explain..."
+        ]
+      },
+      "newMoon_cancer": {
+        "phrase": "(something important demands attention)",
+        "prompts": [
+          "I need...",
+          "It does me good...",
+          "I want to get closer to...",
+          "I would like to care for...",
+          "I miss...",
+          "I want to give room to...",
+          "I would like to strengthen...",
+          "I would like to recover..."
+        ]
+      },
+      "waxingCrescent_cancer": {
+        "phrase": "(something important is being nurtured)",
+        "prompts": [
+          "I am caring for...",
+          "I am strengthening...",
+          "I am accompanying...",
+          "I am dedicating time to...",
+          "I am sustaining...",
+          "I am cultivating...",
+          "I am paying attention to...",
+          "I am getting closer to..."
+        ]
+      },
+      "firstQuarter_cancer": {
+        "phrase": "(something important is being nurtured)",
+        "prompts": [
+          "I am caring for...",
+          "I am strengthening...",
+          "I am accompanying...",
+          "I am dedicating time to...",
+          "I am sustaining...",
+          "I am cultivating...",
+          "I am paying attention to...",
+          "I am getting closer to..."
+        ]
+      },
+      "waxingGibbous_cancer": {
+        "phrase": "(something important is being nurtured)",
+        "prompts": [
+          "I am caring for...",
+          "I am strengthening...",
+          "I am accompanying...",
+          "I am dedicating time to...",
+          "I am sustaining...",
+          "I am cultivating...",
+          "I am paying attention to...",
+          "I am getting closer to..."
+        ]
+      },
+      "fullMoon_cancer": {
+        "phrase": "(something shows what it means to me)",
+        "prompts": [
+          "I appreciate...",
+          "I am grateful for...",
+          "I remember...",
+          "I recognize...",
+          "I realize how much it means...",
+          "I value...",
+          "I understand better...",
+          "I confirmed the importance of..."
+        ]
+      },
+      "waningGibbous_cancer": {
+        "phrase": "(something can rest)",
+        "prompts": [
+          "I am letting go of...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am making space for...",
+          "I am letting it rest...",
+          "I am learning to let go...",
+          "I no longer want to sustain...",
+          "I am saying goodbye to..."
+        ]
+      },
+      "lastQuarter_cancer": {
+        "phrase": "(something can rest)",
+        "prompts": [
+          "I am letting go of...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am making space for...",
+          "I am letting it rest...",
+          "I am learning to let go...",
+          "I no longer want to sustain...",
+          "I am saying goodbye to..."
+        ]
+      },
+      "waningCrescent_cancer": {
+        "phrase": "(something can rest)",
+        "prompts": [
+          "I am letting go of...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am making space for...",
+          "I am letting it rest...",
+          "I am learning to let go...",
+          "I no longer want to sustain...",
+          "I am saying goodbye to..."
+        ]
+      },
+      "newMoon_leo": {
+        "phrase": "(something wants to express itself)",
+        "prompts": [
+          "I want to show...",
+          "I would like to create...",
+          "I feel like sharing...",
+          "I want to dare to...",
+          "I am excited by the idea of...",
+          "I would like to shine in...",
+          "I want to develop...",
+          "I would like to enjoy more of..."
+        ]
+      },
+      "waxingCrescent_leo": {
+        "phrase": "(something seeks to take its place)",
+        "prompts": [
+          "I am creating...",
+          "I am expressing...",
+          "I am sharing...",
+          "I am developing...",
+          "I am trusting more in...",
+          "I am showing...",
+          "I am giving life to...",
+          "I am betting on..."
+        ]
+      },
+      "firstQuarter_leo": {
+        "phrase": "(something seeks to take its place)",
+        "prompts": [
+          "I am creating...",
+          "I am expressing...",
+          "I am sharing...",
+          "I am developing...",
+          "I am trusting more in...",
+          "I am showing...",
+          "I am giving life to...",
+          "I am betting on..."
+        ]
+      },
+      "waxingGibbous_leo": {
+        "phrase": "(something seeks to take its place)",
+        "prompts": [
+          "I am creating...",
+          "I am expressing...",
+          "I am sharing...",
+          "I am developing...",
+          "I am trusting more in...",
+          "I am showing...",
+          "I am giving life to...",
+          "I am betting on..."
+        ]
+      },
+      "fullMoon_leo": {
+        "phrase": "(something becomes visible)",
+        "prompts": [
+          "I recognize...",
+          "I am proud of...",
+          "I discovered...",
+          "I realize...",
+          "I confirmed...",
+          "I see clearly...",
+          "I appreciate...",
+          "I can recognize..."
+        ]
+      },
+      "waningGibbous_leo": {
+        "phrase": "(something no longer needs to be proven)",
+        "prompts": [
+          "I am letting go of...",
+          "I no longer need to prove...",
+          "I am leaving behind...",
+          "I am learning to trust...",
+          "I am making space for...",
+          "I no longer seek...",
+          "I am letting it rest...",
+          "I am freeing myself from..."
+        ]
+      },
+      "lastQuarter_leo": {
+        "phrase": "(something no longer needs to be proven)",
+        "prompts": [
+          "I am letting go of...",
+          "I no longer need to prove...",
+          "I am leaving behind...",
+          "I am learning to trust...",
+          "I am making space for...",
+          "I no longer seek...",
+          "I am letting it rest...",
+          "I am freeing myself from..."
+        ]
+      },
+      "waningCrescent_leo": {
+        "phrase": "(something no longer needs to be proven)",
+        "prompts": [
+          "I am letting go of...",
+          "I no longer need to prove...",
+          "I am leaving behind...",
+          "I am learning to trust...",
+          "I am making space for...",
+          "I no longer seek...",
+          "I am letting it rest...",
+          "I am freeing myself from..."
+        ]
+      },
+      "newMoon_virgo": {
+        "phrase": "(something can be improved)",
+        "prompts": [
+          "I would like to organize...",
+          "I want to pay more attention to...",
+          "I am considering adjusting...",
+          "I would like to improve...",
+          "I want to simplify...",
+          "I would like to organize...",
+          "I am thinking of caring better for...",
+          "I want to develop..."
+        ]
+      },
+      "waxingCrescent_virgo": {
+        "phrase": "(something is being refined)",
+        "prompts": [
+          "I am organizing...",
+          "I am improving...",
+          "I am adjusting...",
+          "I am learning...",
+          "I am developing...",
+          "I am practicing...",
+          "I am paying attention to...",
+          "I am perfecting..."
+        ]
+      },
+      "firstQuarter_virgo": {
+        "phrase": "(something is being refined)",
+        "prompts": [
+          "I am organizing...",
+          "I am improving...",
+          "I am adjusting...",
+          "I am learning...",
+          "I am developing...",
+          "I am practicing...",
+          "I am paying attention to...",
+          "I am perfecting..."
+        ]
+      },
+      "waxingGibbous_virgo": {
+        "phrase": "(something is being refined)",
+        "prompts": [
+          "I am organizing...",
+          "I am improving...",
+          "I am adjusting...",
+          "I am learning...",
+          "I am developing...",
+          "I am practicing...",
+          "I am paying attention to...",
+          "I am perfecting..."
+        ]
+      },
+      "fullMoon_virgo": {
+        "phrase": "(something shows how it works)",
+        "prompts": [
+          "I understand better...",
+          "I recognize...",
+          "I realize...",
+          "I discovered...",
+          "I confirmed...",
+          "I see clearly...",
+          "I learned that...",
+          "I identified..."
+        ]
+      },
+      "waningGibbous_virgo": {
+        "phrase": "(something can be debugged/cleansed)",
+        "prompts": [
+          "I am simplifying...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am correcting...",
+          "I am discarding...",
+          "I am letting go...",
+          "I am reorganizing...",
+          "I am making space for..."
+        ]
+      },
+      "lastQuarter_virgo": {
+        "phrase": "(something can be debugged/cleansed)",
+        "prompts": [
+          "I am simplifying...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am correcting...",
+          "I am discarding...",
+          "I am letting go...",
+          "I am reorganizing...",
+          "I am making space for..."
+        ]
+      },
+      "waningCrescent_virgo": {
+        "phrase": "(something can be debugged/cleansed)",
+        "prompts": [
+          "I am simplifying...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am correcting...",
+          "I am discarding...",
+          "I am letting go...",
+          "I am reorganizing...",
+          "I am making space for..."
+        ]
+      },
+      "newMoon_libra": {
+        "phrase": "(something seeks balance)",
+        "prompts": [
+          "I would like to get closer to...",
+          "I want to understand better...",
+          "I would like to share...",
+          "I want to find a common ground with...",
+          "I am considering...",
+          "I would like to open up to...",
+          "I want to listen more...",
+          "I would like to strengthen a bond with..."
+        ]
+      },
+      "waxingCrescent_libra": {
+        "phrase": "(something is finding its place)",
+        "prompts": [
+          "I am building...",
+          "I am getting closer to...",
+          "I am sharing...",
+          "I am listening...",
+          "I am collaborating...",
+          "I am strengthening...",
+          "I am finding balance in...",
+          "I am creating space for..."
+        ]
+      },
+      "firstQuarter_libra": {
+        "phrase": "(something is finding its place)",
+        "prompts": [
+          "I am building...",
+          "I am getting closer to...",
+          "I am sharing...",
+          "I am listening...",
+          "I am collaborating...",
+          "I am strengthening...",
+          "I am finding balance in...",
+          "I am creating space for..."
+        ]
+      },
+      "waxingGibbous_libra": {
+        "phrase": "(something is finding its place)",
+        "prompts": [
+          "I am building...",
+          "I am getting closer to...",
+          "I am sharing...",
+          "I am listening...",
+          "I am collaborating...",
+          "I am strengthening...",
+          "I am finding balance in...",
+          "I am creating space for..."
+        ]
+      },
+      "fullMoon_libra": {
+        "phrase": "(something reveals its dynamics)",
+        "prompts": [
+          "I recognize...",
+          "I understand better...",
+          "I realize...",
+          "I appreciate...",
+          "I confirmed...",
+          "I see clearly...",
+          "I value...",
+          "I discovered..."
+        ]
+      },
+      "waningGibbous_libra": {
+        "phrase": "(something can be rearranged)",
+        "prompts": [
+          "I am letting go of...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am keeping my distance from...",
+          "I am redefining...",
+          "I am making space for...",
+          "I am reconsidering...",
+          "I am regaining balance in..."
+        ]
+      },
+      "lastQuarter_libra": {
+        "phrase": "(something can be rearranged)",
+        "prompts": [
+          "I am letting go of...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am keeping my distance from...",
+          "I am redefining...",
+          "I am making space for...",
+          "I am reconsidering...",
+          "I am regaining balance in..."
+        ]
+      },
+      "waningCrescent_libra": {
+        "phrase": "(something can be rearranged)",
+        "prompts": [
+          "I am letting go of...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am keeping my distance from...",
+          "I am redefining...",
+          "I am making space for...",
+          "I am reconsidering...",
+          "I am regaining balance in..."
+        ]
+      },
+      "newMoon_scorpio": {
+        "phrase": "(something deep seeks to reveal itself)",
+        "prompts": [
+          "I want to understand...",
+          "I would like to explore...",
+          "I am curious about...",
+          "I am ready to look at...",
+          "I want to get closer to...",
+          "I would like to discover...",
+          "There is something I want to understand better about...",
+          "I am considering deepening..."
+        ]
+      },
+      "waxingCrescent_scorpio": {
+        "phrase": "(something is being crossed/navigated)",
+        "prompts": [
+          "I am exploring...",
+          "I am deepening my understanding of...",
+          "I am facing...",
+          "I am discovering...",
+          "I am going through...",
+          "I am investigating...",
+          "I am observing...",
+          "I am connecting with..."
+        ]
+      },
+      "firstQuarter_scorpio": {
+        "phrase": "(something is being crossed/navigated)",
+        "prompts": [
+          "I am exploring...",
+          "I am deepening my understanding of...",
+          "I am facing...",
+          "I am discovering...",
+          "I am going through...",
+          "I am investigating...",
+          "I am observing...",
+          "I am connecting with..."
+        ]
+      },
+      "waxingGibbous_scorpio": {
+        "phrase": "(something is being crossed/navigated)",
+        "prompts": [
+          "I am exploring...",
+          "I am deepening my understanding of...",
+          "I am facing...",
+          "I am discovering...",
+          "I am going through...",
+          "I am investigating...",
+          "I am observing...",
+          "I am connecting with..."
+        ]
+      },
+      "fullMoon_scorpio": {
+        "phrase": "(something reveals its truth)",
+        "prompts": [
+          "I recognize...",
+          "I discovered...",
+          "I understand better...",
+          "I realize...",
+          "I can no longer ignore...",
+          "I see clearly...",
+          "I confirmed...",
+          "Now I understand..."
+        ]
+      },
+      "waningGibbous_scorpio": {
+        "phrase": "(something can be transformed)",
+        "prompts": [
+          "I am letting go of...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am freeing myself from...",
+          "I am closing...",
+          "I am letting go...",
+          "I am transforming my relationship with...",
+          "I am making space for..."
+        ]
+      },
+      "lastQuarter_scorpio": {
+        "phrase": "(something can be transformed)",
+        "prompts": [
+          "I am letting go of...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am freeing myself from...",
+          "I am closing...",
+          "I am letting go...",
+          "I am transforming my relationship with...",
+          "I am making space for..."
+        ]
+      },
+      "waningCrescent_scorpio": {
+        "phrase": "(something can be transformed)",
+        "prompts": [
+          "I am letting go of...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am freeing myself from...",
+          "I am closing...",
+          "I am letting go...",
+          "I am transforming my relationship with...",
+          "I am making space for..."
+        ]
+      },
+      "newMoon_sagittarius": {
+        "phrase": "(something invites expansion)",
+        "prompts": [
+          "I would like to explore...",
+          "I want to discover...",
+          "I am curious about...",
+          "I would like to venture into...",
+          "I want to broaden my view on...",
+          "I am considering...",
+          "I would like to learn more about...",
+          "There is something calling me towards..."
+        ]
+      },
+      "waxingCrescent_sagittarius": {
+        "phrase": "(something broadens the horizon)",
+        "prompts": [
+          "I am exploring...",
+          "I am learning...",
+          "I am discovering...",
+          "I am expanding...",
+          "I am following my curiosity about...",
+          "I am opening up to...",
+          "I am moving towards...",
+          "I am finding new possibilities in..."
+        ]
+      },
+      "firstQuarter_sagittarius": {
+        "phrase": "(something broadens the horizon)",
+        "prompts": [
+          "I am exploring...",
+          "I am learning...",
+          "I am discovering...",
+          "I am expanding...",
+          "I am following my curiosity about...",
+          "I am opening up to...",
+          "I am moving towards...",
+          "I am finding new possibilities in..."
+        ]
+      },
+      "waxingGibbous_sagittarius": {
+        "phrase": "(something broadens the horizon)",
+        "prompts": [
+          "I am exploring...",
+          "I am learning...",
+          "I am discovering...",
+          "I am expanding...",
+          "I am following my curiosity about...",
+          "I am opening up to...",
+          "I am moving towards...",
+          "I am finding new possibilities in..."
+        ]
+      },
+      "fullMoon_sagittarius": {
+        "phrase": "(something makes sense)",
+        "prompts": [
+          "I understand better...",
+          "I discovered...",
+          "I realize...",
+          "Now I see...",
+          "I confirmed...",
+          "I recognize...",
+          "I learned that...",
+          "I see with more clarity..."
+        ]
+      },
+      "waningGibbous_sagittarius": {
+        "phrase": "(something can be integrated)",
+        "prompts": [
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am reconsidering...",
+          "I am simplifying...",
+          "I am letting go...",
+          "I am changing my perspective on...",
+          "I am integrating...",
+          "I am making space for..."
+        ]
+      },
+      "lastQuarter_sagittarius": {
+        "phrase": "(something can be integrated)",
+        "prompts": [
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am reconsidering...",
+          "I am simplifying...",
+          "I am letting go...",
+          "I am changing my perspective on...",
+          "I am integrating...",
+          "I am making space for..."
+        ]
+      },
+      "waningCrescent_sagittarius": {
+        "phrase": "(something can be integrated)",
+        "prompts": [
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am reconsidering...",
+          "I am simplifying...",
+          "I am letting go...",
+          "I am changing my perspective on...",
+          "I am integrating...",
+          "I am making space for..."
+        ]
+      },
+      "newMoon_capricorn": {
+        "phrase": "(something deserves commitment)",
+        "prompts": [
+          "I want to build...",
+          "I would like to develop...",
+          "I am considering assuming...",
+          "I want to advance in...",
+          "I would like to strengthen...",
+          "I want to give shape to...",
+          "I am thinking of prioritizing...",
+          "There is something I want to achieve..."
+        ]
+      },
+      "waxingCrescent_capricorn": {
+        "phrase": "(something is taking structure)",
+        "prompts": [
+          "I am building...",
+          "I am advancing in...",
+          "I am developing...",
+          "I am organizing...",
+          "I am strengthening...",
+          "I am working on...",
+          "I am sustaining...",
+          "I am consolidating..."
+        ]
+      },
+      "firstQuarter_capricorn": {
+        "phrase": "(something is taking structure)",
+        "prompts": [
+          "I am building...",
+          "I am advancing in...",
+          "I am developing...",
+          "I am organizing...",
+          "I am strengthening...",
+          "I am working on...",
+          "I am sustaining...",
+          "I am consolidating..."
+        ]
+      },
+      "waxingGibbous_capricorn": {
+        "phrase": "(something is taking structure)",
+        "prompts": [
+          "I am building...",
+          "I am advancing in...",
+          "I am developing...",
+          "I am organizing...",
+          "I am strengthening...",
+          "I am working on...",
+          "I am sustaining...",
+          "I am consolidating..."
+        ]
+      },
+      "fullMoon_capricorn": {
+        "phrase": "(something shows its results)",
+        "prompts": [
+          "I recognize...",
+          "I confirmed...",
+          "I see clearly...",
+          "I realize...",
+          "I understand better...",
+          "I appreciate...",
+          "I discovered...",
+          "I value..."
+        ]
+      },
+      "waningGibbous_capricorn": {
+        "phrase": "(something can be restructured)",
+        "prompts": [
+          "I am simplifying...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am reorganizing...",
+          "I am letting go...",
+          "I am redefining...",
+          "I am making space for...",
+          "I am closing..."
+        ]
+      },
+      "lastQuarter_capricorn": {
+        "phrase": "(something can be restructured)",
+        "prompts": [
+          "I am simplifying...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am reorganizing...",
+          "I am letting go...",
+          "I am redefining...",
+          "I am making space for...",
+          "I am closing..."
+        ]
+      },
+      "waningCrescent_capricorn": {
+        "phrase": "(something can be restructured)",
+        "prompts": [
+          "I am simplifying...",
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am reorganizing...",
+          "I am letting go...",
+          "I am redefining...",
+          "I am making space for...",
+          "I am closing..."
+        ]
+      },
+      "newMoon_aquarius": {
+        "phrase": "(something different seeks space)",
+        "prompts": [
+          "I would like to explore...",
+          "I want to try...",
+          "I am considering...",
+          "I am interested in discovering...",
+          "I want to open up to...",
+          "I am curious about...",
+          "I would like to do things differently in...",
+          "There is an idea I would like to develop..."
+        ]
+      },
+      "waxingCrescent_aquarius": {
+        "phrase": "(something is taking a new shape)",
+        "prompts": [
+          "I am exploring...",
+          "I am experimenting with...",
+          "I am developing...",
+          "I am questioning...",
+          "I am discovering...",
+          "I am connecting with...",
+          "I am broadening my vision on...",
+          "I am finding new possibilities for..."
+        ]
+      },
+      "firstQuarter_aquarius": {
+        "phrase": "(something is taking a new shape)",
+        "prompts": [
+          "I am exploring...",
+          "I am experimenting with...",
+          "I am developing...",
+          "I am questioning...",
+          "I am discovering...",
+          "I am connecting with...",
+          "I am broadening my vision on...",
+          "I am finding new possibilities for..."
+        ]
+      },
+      "waxingGibbous_aquarius": {
+        "phrase": "(something is taking a new shape)",
+        "prompts": [
+          "I am exploring...",
+          "I am experimenting with...",
+          "I am developing...",
+          "I am questioning...",
+          "I am discovering...",
+          "I am connecting with...",
+          "I am broadening my vision on...",
+          "I am finding new possibilities for..."
+        ]
+      },
+      "fullMoon_aquarius": {
+        "phrase": "(something reveals a new perspective)",
+        "prompts": [
+          "I understand better...",
+          "I discovered...",
+          "I realize...",
+          "Now I see...",
+          "I recognize...",
+          "I confirmed...",
+          "I see with more clarity...",
+          "I understood that..."
+        ]
+      },
+      "waningGibbous_aquarius": {
+        "phrase": "(something can be renewed)",
+        "prompts": [
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am letting go...",
+          "I am rethinking...",
+          "I am changing my view on...",
+          "I am freeing myself from...",
+          "I am making space for...",
+          "I am redefining..."
+        ]
+      },
+      "lastQuarter_aquarius": {
+        "phrase": "(something can be renewed)",
+        "prompts": [
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am letting go...",
+          "I am rethinking...",
+          "I am changing my view on...",
+          "I am freeing myself from...",
+          "I am making space for...",
+          "I am redefining..."
+        ]
+      },
+      "waningCrescent_aquarius": {
+        "phrase": "(something can be renewed)",
+        "prompts": [
+          "I am leaving behind...",
+          "I no longer need...",
+          "I am letting go...",
+          "I am rethinking...",
+          "I am changing my view on...",
+          "I am freeing myself from...",
+          "I am making space for...",
+          "I am redefining..."
+        ]
+      },
+      "newMoon_pisces": {
+        "phrase": "(something seeks to be heard)",
+        "prompts": [
+          "I would like to connect with...",
+          "I want to pay attention to...",
+          "I am considering...",
+          "I would like to explore...",
+          "There is something calling me towards...",
+          "I want to give space to...",
+          "I am curious about...",
+          "I would like to get closer to..."
+        ]
+      },
+      "waxingCrescent_pisces": {
+        "phrase": "(something begins to flow)",
+        "prompts": [
+          "I am connecting with...",
+          "I am exploring...",
+          "I am imagining...",
+          "I am observing...",
+          "I am listening...",
+          "I am leaving space for...",
+          "I am discovering...",
+          "I am allowing..."
+        ]
+      },
+      "firstQuarter_pisces": {
+        "phrase": "(something begins to flow)",
+        "prompts": [
+          "I am connecting with...",
+          "I am exploring...",
+          "I am imagining...",
+          "I am observing...",
+          "I am listening...",
+          "I am leaving space for...",
+          "I am discovering...",
+          "I am allowing..."
+        ]
+      },
+      "waxingGibbous_pisces": {
+        "phrase": "(something begins to flow)",
+        "prompts": [
+          "I am connecting with...",
+          "I am exploring...",
+          "I am imagining...",
+          "I am observing...",
+          "I am listening...",
+          "I am leaving space for...",
+          "I am discovering...",
+          "I am allowing..."
+        ]
+      },
+      "fullMoon_pisces": {
+        "phrase": "(something becomes more perceptible)",
+        "prompts": [
+          "I recognize...",
+          "I realize...",
+          "I understand better...",
+          "I discovered...",
+          "Now I see...",
+          "I perceive with more clarity...",
+          "I confirmed...",
+          "I understood that..."
+        ]
+      },
+      "waningGibbous_pisces": {
+        "phrase": "(something can be dissolved)",
+        "prompts": [
+          "I am letting go...",
+          "I am letting go...",
+          "I no longer need...",
+          "I am accepting...",
+          "I am making space for...",
+          "I am freeing myself from...",
+          "I am leaving behind...",
+          "I am closing..."
+        ]
+      },
+      "lastQuarter_pisces": {
+        "phrase": "(something can be dissolved)",
+        "prompts": [
+          "I am letting go...",
+          "I am letting go...",
+          "I no longer need...",
+          "I am accepting...",
+          "I am making space for...",
+          "I am freeing myself from...",
+          "I am leaving behind...",
+          "I am closing..."
+        ]
+      },
+      "waningCrescent_pisces": {
+        "phrase": "(something can be dissolved)",
+        "prompts": [
+          "I am letting go...",
+          "I am letting go...",
+          "I no longer need...",
+          "I am accepting...",
+          "I am making space for...",
+          "I am freeing myself from...",
+          "I am leaving behind...",
+          "I am closing..."
+        ]
+      }
+    }
+  }
+}

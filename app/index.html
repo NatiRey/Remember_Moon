@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="/app/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Remember Moon — Diario lunar y astrológico">
+  <meta name="theme-color" content="#0F1A13">
+
+  <!-- iPhone: full screen, icon and name on the home screen -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Remember Moon">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>Remember Moon</title>
+
+  <style>
+    html, body { margin: 0; height: 100%; background: #0F1A13; }
+    #loading, #install {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; text-align: center;
+      background: #0F1A13; color: #EDF2EE; font: 17px/1.45 -apple-system, system-ui, sans-serif;
+    }
+    #loading img { width: 120px; animation: glow 2.4s ease-in-out infinite; }
+    @keyframes glow { 50% { opacity: .5; } }
+    @media (prefers-reduced-motion: reduce) { #loading img { animation: none; } }
+    #install { z-index: 10; padding: 32px; box-sizing: border-box; overflow: auto; }
+    #install[hidden] { display: none; }
+    #install img { width: 88px; border-radius: 20px; }
+    #install h1 { font-size: 24px; font-weight: 600; margin: 20px 0 8px; }
+    #install p { margin: 0 0 16px; max-width: 22em; }
+    #install ol { text-align: left; max-width: 20em; padding-left: 1.4em; margin: 0 0 20px; }
+    #install li { margin-bottom: 8px; }
+    #install button {
+      background: none; border: 0; color: #E5C38C; font: inherit; padding: 12px;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div id="loading"><img src="icons/moon.png" alt=""></div>
+
+  <!-- Safari erases the data of sites that are not used for a week, but not of
+       apps on the home screen, and it does not share data between the two. So
+       the app has to be installed before writing anything. -->
+  <div id="install" role="dialog" aria-modal="true" hidden>
+    <img src="icons/apple-touch-icon.png" alt="">
+    <h1></h1><p></p><ol></ol>
+    <button type="button"></button>
+  </div>
+
+  <script src="start.js"></script>
+</body>
+</html>
