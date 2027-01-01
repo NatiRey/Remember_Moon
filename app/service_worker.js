@@ -4,7 +4,7 @@
 // tool/build_web.ps1 fills in both values. A new version is downloaded whole
 // in the background and starts being used the next time the app is opened
 // (see start.js).
-const VERSION = '2dfeb45e30a3758e';
+const VERSION = '06fcccbf72faeef1';
 const FILES = ['./',
   'assets/AssetManifest.bin',
   'assets/AssetManifest.bin.json',
